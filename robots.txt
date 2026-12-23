@@ -1,3 +1,4 @@
+# Aube Stellaire
 User-agent: *
 Allow: /
 
